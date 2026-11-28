@@ -142,7 +142,7 @@
           {
             "position": {
               "x": -1300,
-              "y": -118
+              "y": -90
             },
             "size": {
               "width": 280,
@@ -1117,105 +1117,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "MQTT Telemetry (Wi-Fi)",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "MQTT Telemetry (Wi-Fi)"
-            ],
-            "id": "83653b66-8a6d-4197-8bd6-761f84de319b",
-            "source": {
-              "x": -1086,
-              "y": -210
-            },
-            "target": {
-              "x": -920,
-              "y": -150
-            },
-            "vertices": [
-              {
-                "x": -1000,
-                "y": -170
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "MQTT Telemetry (Wi-Fi)",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "MQTT Telemetry (Wi-Fi)"
-            ],
-            "id": "6b927a9c-b860-4c31-b405-240c6934c89e",
-            "source": {
-              "x": -1088,
-              "y": -40
-            },
-            "target": {
-              "x": -920,
-              "y": -150
-            },
-            "vertices": []
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "Local Administration",
               "description": "",
               "outOfScope": false,
@@ -1600,6 +1501,58 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "MQTT Telemetry (Wi-Fi)",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "MQTT Telemetry (Wi-Fi)"
+            ],
+            "id": "ed8db94a-2eeb-478e-8030-8bb1098b8035",
+            "source": {
+              "x": -1088,
+              "y": -220
+            },
+            "target": {
+              "x": -920,
+              "y": -150
+            },
+            "vertices": [
+              {
+                "x": -1010,
+                "y": -190
+              }
+            ]
+          },
+          {
             "position": {
               "x": 130,
               "y": -150
@@ -1744,6 +1697,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 13,
             "ports": {
               "groups": {
                 "top": {
@@ -1840,8 +1794,7 @@
               "isWebApplication": false,
               "privilegeLevel": "",
               "threats": []
-            },
-            "zIndex": 13
+            }
           },
           {
             "shape": "flow",
@@ -1894,6 +1847,88 @@
                 "y": -70
               }
             ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 15,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "MQTT Telemetry (Wi-Fi)",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "MQTT Telemetry (Wi-Fi)"
+            ],
+            "id": "6b927a9c-b860-4c31-b405-240c6934c89e",
+            "source": {
+              "x": -1080,
+              "y": -30
+            },
+            "target": {
+              "x": -920,
+              "y": -150
+            },
+            "vertices": [
+              {
+                "x": -1030,
+                "y": -70
+              }
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           }
         ],
         "description": "Data flow diagram showing the ESP32 sensor nodes, Mosquitto MQTT broker, Python bridge, Mobius oneM2M platform, MySQL database and trust boundaries."

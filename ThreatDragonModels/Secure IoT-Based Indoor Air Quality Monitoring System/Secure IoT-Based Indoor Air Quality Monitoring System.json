@@ -128,8 +128,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "c1dc9087-b4d5-413d-b65b-9f54cd58cb93",
             "zIndex": -1,
+            "id": "c1dc9087-b4d5-413d-b65b-9f54cd58cb93",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "                                                        User Zone",
@@ -1515,22 +1515,7 @@
               "x": -590,
               "y": -150
             },
-            "vertices": [],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
+            "vertices": []
           },
           {
             "position": {

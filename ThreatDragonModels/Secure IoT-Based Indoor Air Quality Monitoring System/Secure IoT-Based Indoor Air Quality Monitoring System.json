@@ -1628,7 +1628,7 @@
             "data": {
               "type": "tm.Store",
               "name": "D2 Security Logs",
-              "description": "",
+              "description": "Stores security-related events, system activities and relevant monitoring logs for auditing and security investigation.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1639,6 +1639,13 @@
               "storesCredentials": false,
               "storesInventory": false,
               "threats": []
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
@@ -1749,7 +1756,7 @@
             "data": {
               "type": "tm.Process",
               "name": "7.0 Telegram Bot",
-              "description": "Provides an interface for operators to monitor indoor air quality readings, including temperature, humidity and gas-related sensor data received from the IoT monitoring system.",
+              "description": "Sends automatic alert notifications to the operator through Telegram when abnormal indoor air quality readings or predefined threshold conditions are detected by the monitoring system.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",

@@ -20,43 +20,6 @@
         "version": "2.6.2",
         "cells": [
           {
-            "shape": "edge",
-            "attrs": {
-              "line": {
-                "targetMarker": {
-                  "name": "block",
-                  "width": 12,
-                  "height": 8
-                }
-              }
-            },
-            "id": "dfd01c01-a656-4b1e-9ae4-114d82a8685a",
-            "zIndex": 0,
-            "source": {
-              "cell": "c8e87021-174b-4b57-b282-7a68febaec98",
-              "port": "ae4a1494-c195-48d5-8f78-f9e40826fdaa"
-            },
-            "target": {
-              "x": -150,
-              "y": 80
-            },
-            "data": {
-              "type": "tm.Flow",
-              "name": "Data Flow",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            }
-          },
-          {
             "position": {
               "x": -1300,
               "y": -300
@@ -538,7 +501,7 @@
           },
           {
             "position": {
-              "x": -350,
+              "x": -310,
               "y": -220
             },
             "size": {
@@ -658,8 +621,8 @@
           },
           {
             "position": {
-              "x": 40,
-              "y": -230
+              "x": 130,
+              "y": -240
             },
             "size": {
               "width": 200,
@@ -899,7 +862,7 @@
           },
           {
             "position": {
-              "x": 90,
+              "x": 80,
               "y": 45
             },
             "size": {
@@ -1016,7 +979,7 @@
           },
           {
             "position": {
-              "x": -360,
+              "x": -350,
               "y": 0
             },
             "size": {
@@ -1253,52 +1216,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Data Flow"
-            ],
-            "id": "1bbd0ec8-f345-4841-b8ce-e44ddf8e3d7c",
-            "source": {
-              "x": -440,
-              "y": -150
-            },
-            "target": {
-              "x": -290,
-              "y": -150
-            }
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "Local Administration",
               "description": "",
               "outOfScope": false,
@@ -1325,58 +1242,6 @@
               "port": "8d350ede-7c62-4f6a-962d-de53b3dedd77"
             },
             "vertices": []
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Data Flow",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Data Flow"
-            ],
-            "id": "7e01368d-1ae7-44fa-bb8f-deb01f8ed7fd",
-            "source": {
-              "x": -460,
-              "y": -90
-            },
-            "target": {
-              "x": -290,
-              "y": 70
-            },
-            "vertices": [
-              {
-                "x": -390,
-                "y": -30
-              }
-            ]
           },
           {
             "shape": "flow",
@@ -1463,7 +1328,7 @@
             ],
             "id": "f2d26b63-3a2d-4c37-9000-d57a279aae18",
             "source": {
-              "x": -137,
+              "x": -100,
               "y": -150
             },
             "target": {
@@ -1472,10 +1337,155 @@
             },
             "vertices": [
               {
-                "x": -60,
+                "x": -20,
                 "y": -170
               }
             ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "oneM2M HTTP\n Requests",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "oneM2M HTTP\n Requests"
+            ],
+            "id": "1bbd0ec8-f345-4841-b8ce-e44ddf8e3d7c",
+            "source": {
+              "x": -440,
+              "y": -150
+            },
+            "target": {
+              "x": -250,
+              "y": -150
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Blynk HTTP API",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Blynk HTTP API"
+            ],
+            "id": "7e01368d-1ae7-44fa-bb8f-deb01f8ed7fd",
+            "source": {
+              "x": -460,
+              "y": -90
+            },
+            "target": {
+              "x": -290,
+              "y": 70
+            },
+            "vertices": [
+              {
+                "x": -370,
+                "y": -10
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "c4b877d9-96cd-4ce8-b710-d6e4d13daf6c",
+            "source": {
+              "x": -130,
+              "y": 70
+            },
+            "target": {
+              "cell": "c8e87021-174b-4b57-b282-7a68febaec98",
+              "port": "ae4a1494-c195-48d5-8f78-f9e40826fdaa"
+            }
           }
         ],
         "description": "Data flow diagram showing the ESP32 sensor nodes, Mosquitto MQTT broker, Python bridge, Mobius oneM2M platform, MySQL database and trust boundaries."

@@ -862,8 +862,8 @@
           },
           {
             "position": {
-              "x": 210,
-              "y": 32
+              "x": 180,
+              "y": 92
             },
             "size": {
               "width": 140,
@@ -980,7 +980,7 @@
           {
             "position": {
               "x": -310,
-              "y": -43
+              "y": -58
             },
             "size": {
               "width": 280,
@@ -1409,52 +1409,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "HTTPS Dashboard\n Access",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "HTTPS Dashboard\n Access"
-            ],
-            "id": "9ffd6a54-3394-4e8b-bed4-49ee8dd4fde0",
-            "source": {
-              "x": 80,
-              "y": 80
-            },
-            "target": {
-              "x": -130,
-              "y": 80
-            }
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "Security Logs",
               "description": "",
               "outOfScope": false,
@@ -1482,6 +1436,170 @@
             }
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "HTTPS Alert \nNotification",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "HTTPS Alert \nNotification"
+            ],
+            "id": "20eb2f64-47c7-497e-ba81-fa0db940a45f",
+            "source": {
+              "x": -473,
+              "y": -90
+            },
+            "target": {
+              "x": -240,
+              "y": 170
+            },
+            "vertices": [
+              {
+                "x": -360,
+                "y": 30
+              },
+              {
+                "x": -340,
+                "y": 50
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Telegram Alert Message",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Telegram Alert Message"
+            ],
+            "id": "f258ff21-9888-4d14-a47e-f1b91ce32983",
+            "source": {
+              "x": -100,
+              "y": 190
+            },
+            "target": {
+              "cell": "c8e87021-174b-4b57-b282-7a68febaec98",
+              "port": "ae4a1494-c195-48d5-8f78-f9e40826fdaa"
+            },
+            "vertices": [
+              {
+                "x": 10,
+                "y": 160
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "HTTPS Dashboard\n Access",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "HTTPS Dashboard\n Access"
+            ],
+            "id": "9ffd6a54-3394-4e8b-bed4-49ee8dd4fde0",
+            "source": {
+              "x": 180,
+              "y": 120
+            },
+            "target": {
+              "x": -90,
+              "y": 20
+            },
+            "vertices": [
+              {
+                "x": 40,
+                "y": 70
+              },
+              {
+                "x": 20,
+                "y": 70
+              }
+            ]
+          },
+          {
             "position": {
               "x": 130,
               "y": -150
@@ -1505,6 +1623,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 11,
             "ports": {
               "groups": {
                 "top": {
@@ -1588,7 +1707,6 @@
               ]
             },
             "id": "c242bdcd-8a1f-47e3-ae2f-b8d0e8580c50",
-            "zIndex": 11,
             "data": {
               "type": "tm.Store",
               "name": "D2 Security Logs",
@@ -1606,6 +1724,126 @@
             }
           },
           {
+            "position": {
+              "x": -310,
+              "y": 114
+            },
+            "size": {
+              "width": 280,
+              "height": 150
+            },
+            "attrs": {
+              "text": {
+                "text": "7.0 Telegram Bot"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "d10f0354-f99a-4114-8c4f-118cdd2907ac"
+                },
+                {
+                  "group": "right",
+                  "id": "8919812d-d81c-47fe-8f49-ead937db0e71"
+                },
+                {
+                  "group": "bottom",
+                  "id": "8d350ede-7c62-4f6a-962d-de53b3dedd77"
+                },
+                {
+                  "group": "left",
+                  "id": "8043e9ee-0532-446c-8c97-fb1a2320ad15"
+                }
+              ]
+            },
+            "id": "9537797c-75c0-4a56-900b-63792d419644",
+            "data": {
+              "type": "tm.Process",
+              "name": "7.0 Telegram Bot",
+              "description": "Provides an interface for operators to monitor indoor air quality readings, including temperature, humidity and gas-related sensor data received from the IoT monitoring system.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            },
+            "zIndex": 13
+          },
+          {
             "shape": "flow",
             "attrs": {
               "line": {
@@ -1621,7 +1859,7 @@
             },
             "width": 200,
             "height": 100,
-            "zIndex": 12,
+            "zIndex": 14,
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
@@ -1643,17 +1881,17 @@
             ],
             "id": "7e01368d-1ae7-44fa-bb8f-deb01f8ed7fd",
             "source": {
-              "x": -460,
-              "y": -90
+              "x": -450,
+              "y": -120
             },
             "target": {
-              "x": -240,
-              "y": 60
+              "x": -250,
+              "y": 0
             },
             "vertices": [
               {
                 "x": -370,
-                "y": -10
+                "y": -70
               }
             ]
           }

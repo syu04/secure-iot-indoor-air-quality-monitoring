@@ -123,7 +123,7 @@
             },
             "attrs": {
               "label": {
-                "text": "                                        External Cloud / User Zone"
+                "text": "                                        TB4: External Cloud / User Zone"
               }
             },
             "visible": true,
@@ -132,7 +132,7 @@
             "id": "c1dc9087-b4d5-413d-b65b-9f54cd58cb93",
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "                                        External Cloud / User Zone",
+              "name": "                                        TB4: External Cloud / User Zone",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,

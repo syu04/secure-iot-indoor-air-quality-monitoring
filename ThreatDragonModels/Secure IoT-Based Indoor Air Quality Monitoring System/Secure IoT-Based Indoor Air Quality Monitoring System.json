@@ -621,7 +621,7 @@
           },
           {
             "position": {
-              "x": -10,
+              "x": 30,
               "y": -178
             },
             "size": {
@@ -741,13 +741,6 @@
               "storesCredentials": false,
               "storesInventory": false,
               "threats": []
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
             }
           },
           {
@@ -1442,21 +1435,26 @@
             "vertices": []
           },
           {
-            "shape": "edge",
+            "shape": "flow",
             "attrs": {
               "line": {
+                "stroke": "#333333",
                 "targetMarker": {
-                  "name": "block",
-                  "width": 12,
-                  "height": 8
-                }
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
               }
             },
-            "id": "0a875b10-73a9-40d2-ab95-44dd1352f12a",
-            "zIndex": 11,
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
+              "name": "Database Storage",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1469,114 +1467,24 @@
               "threats": [],
               "trustBoundaryIds": []
             },
+            "labels": [
+              "Database Storage"
+            ],
+            "id": "36b41ce8-9ce5-4b91-bf11-4f6b75f5bfa4",
             "source": {
               "cell": "3ec1a9b8-54ca-4c40-838d-157498675271",
               "port": "f3887473-0e7f-4622-bb20-4ad9d719f59a"
             },
             "target": {
-              "x": -130,
-              "y": -160
+              "cell": "3ec1a9b8-54ca-4c40-838d-157498675271",
+              "port": "f3887473-0e7f-4622-bb20-4ad9d719f59a"
             },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
+            "vertices": [
+              {
+                "x": -60,
+                "y": -148
+              }
+            ]
           }
         ],
         "description": "Data flow diagram showing the ESP32 sensor nodes, Mosquitto MQTT broker, Python bridge, Mobius oneM2M platform, MySQL database and trust boundaries."

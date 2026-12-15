@@ -142,6 +142,13 @@
               "containedElements": [
                 "c8e87021-174b-4b57-b282-7a68febaec98"
               ]
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
@@ -755,7 +762,7 @@
             },
             "attrs": {
               "text": {
-                "text": "D1 Mobius MySQL Database"
+                "text": "D1 Mobius Database"
               },
               "topLine": {
                 "strokeWidth": 1.5,
@@ -854,7 +861,7 @@
             "id": "3ec1a9b8-54ca-4c40-838d-157498675271",
             "data": {
               "type": "tm.Store",
-              "name": "D1 Mobius MySQL Database",
+              "name": "D1 Mobius Database",
               "description": "Stores IoT resource data managed by the Mobius oneM2M platform, including environmental sensor readings from the classroom and laboratory.",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1113,7 +1120,7 @@
             },
             "attrs": {
               "text": {
-                "text": "6.0 Blynk Dashboard"
+                "text": "6.0 Node Red \nDashboard"
               },
               "body": {
                 "stroke": "#333333",
@@ -1209,7 +1216,7 @@
             "id": "1be42a63-441a-4432-a327-18c19c8631df",
             "data": {
               "type": "tm.Process",
-              "name": "6.0 Blynk Dashboard",
+              "name": "6.0 Node Red \nDashboard",
               "description": "Provides an interface for operators to monitor indoor air quality readings, including temperature, humidity and gas-related sensor data received from the IoT monitoring system.",
               "outOfScope": false,
               "isTrustBoundary": false,

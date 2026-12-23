@@ -1763,11 +1763,11 @@
           },
           {
             "position": {
-              "x": -280,
+              "x": -270.00000000000006,
               "y": 320
             },
             "size": {
-              "width": 220,
+              "width": 210,
               "height": 150
             },
             "attrs": {
@@ -2377,6 +2377,58 @@
               "cell": "c8e87021-174b-4b57-b282-7a68febaec98",
               "port": "9773a4d2-9e33-4c91-83a4-1d609abb454d"
             }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 24,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "d7e6f48e-0583-4762-a767-db20fbce2cbb",
+            "source": {
+              "x": -473,
+              "y": -110
+            },
+            "target": {
+              "x": -230,
+              "y": 370
+            },
+            "vertices": [
+              {
+                "x": -350,
+                "y": 150
+              }
+            ]
           }
         ],
         "description": "Data flow diagram showing the ESP32 sensor nodes, Mosquitto MQTT broker, Python bridge, Mobius oneM2M platform, MySQL database and trust boundaries."

@@ -116,6 +116,42 @@
           },
           {
             "position": {
+              "x": -419.00000000000153,
+              "y": -19.99999999999818
+            },
+            "size": {
+              "width": 810,
+              "height": 520
+            },
+            "attrs": {
+              "label": {
+                "text": "                                                                                                                      TB4 – External Cloud / User Zone"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "85c36504-9f19-4d54-9e79-f10b2d726701",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "                                                                                                                      TB4 – External Cloud / User Zone",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [
+                "a236fb0c-0061-4811-a90a-c69a24f61e62",
+                "45340d22-9cda-4ac2-8df6-fd2faa066889"
+              ],
+              "containedElements": [
+                "c8e87021-174b-4b57-b282-7a68febaec98",
+                "1be42a63-441a-4432-a327-18c19c8631df",
+                "9537797c-75c0-4a56-900b-63792d419644",
+                "2019c1cc-e533-4dfc-be8b-0b207089a90a"
+              ]
+            }
+          },
+          {
+            "position": {
               "x": -1300,
               "y": -300
             },
@@ -1237,7 +1273,32 @@
               "cell": "12bf672b-1023-4cc8-97ba-ffe687ff5217",
               "port": "8d350ede-7c62-4f6a-962d-de53b3dedd77"
             },
-            "vertices": []
+            "vertices": [],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "shape": "flow",
@@ -1612,7 +1673,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "85c36504-9f19-4d54-9e79-f10b2d726701"
+              ]
             },
             "labels": [
               "HTTPS Dashboard Access"
@@ -2061,6 +2124,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 20,
             "ports": {
               "groups": {
                 "top": {
@@ -2158,8 +2222,7 @@
               "storesCredentials": false,
               "storesInventory": false,
               "threats": []
-            },
-            "zIndex": 20
+            }
           },
           {
             "position": {
@@ -2182,6 +2245,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 21,
             "ports": {
               "groups": {
                 "top": {
@@ -2279,7 +2343,6 @@
               "privilegeLevel": "",
               "threats": []
             },
-            "zIndex": 21,
             "children": [
               "031746e1-b1a0-4661-aab2-ac4dbae57d32"
             ]
@@ -2321,6 +2384,7 @@
               "Data Flow"
             ],
             "id": "031746e1-b1a0-4661-aab2-ac4dbae57d32",
+            "parent": "2019c1cc-e533-4dfc-be8b-0b207089a90a",
             "source": {
               "cell": "2019c1cc-e533-4dfc-be8b-0b207089a90a",
               "port": "8919812d-d81c-47fe-8f49-ead937db0e71"
@@ -2329,8 +2393,7 @@
               "cell": "2019c1cc-e533-4dfc-be8b-0b207089a90a",
               "port": "8919812d-d81c-47fe-8f49-ead937db0e71"
             },
-            "vertices": [],
-            "parent": "2019c1cc-e533-4dfc-be8b-0b207089a90a"
+            "vertices": []
           },
           {
             "shape": "flow",
@@ -2363,7 +2426,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "85c36504-9f19-4d54-9e79-f10b2d726701"
+              ]
             },
             "labels": [
               "Telegram Alert Message"
@@ -2398,7 +2463,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
+              "name": "HTTPS Alert\nNotification",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -2412,12 +2477,12 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Data Flow"
+              "HTTPS Alert\nNotification"
             ],
             "id": "d7e6f48e-0583-4762-a767-db20fbce2cbb",
             "source": {
-              "x": -473,
-              "y": -110
+              "x": -470,
+              "y": -80
             },
             "target": {
               "x": -230,
@@ -2425,8 +2490,16 @@
             },
             "vertices": [
               {
-                "x": -350,
-                "y": 150
+                "x": -410,
+                "y": 50
+              },
+              {
+                "x": -380,
+                "y": 120
+              },
+              {
+                "x": -340,
+                "y": 190
               }
             ]
           }

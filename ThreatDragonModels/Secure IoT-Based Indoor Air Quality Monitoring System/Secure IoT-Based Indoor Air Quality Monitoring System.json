@@ -103,45 +103,52 @@
               "hasOpenThreats": false,
               "crossingFlows": [
                 "f2d26b63-3a2d-4c37-9000-d57a279aae18",
-                "a80f694d-4594-4161-867a-ee3a39e437cc"
+                "a80f694d-4594-4161-867a-ee3a39e437cc",
+                "5c84e2f0-54c9-41e9-85f7-1c3533fc0a03"
               ],
               "containedElements": [
                 "9cb7dddc-9c42-40f7-bf72-72962f967966",
                 "3ec1a9b8-54ca-4c40-838d-157498675271",
-                "c242bdcd-8a1f-47e3-ae2f-b8d0e8580c50"
+                "c242bdcd-8a1f-47e3-ae2f-b8d0e8580c50",
+                "3e266d6c-6c91-4258-ab82-3722a08dc9dd"
               ]
             }
           },
           {
-            "position": {
-              "x": -299.99999999999994,
-              "y": -30
-            },
-            "size": {
-              "width": 680,
-              "height": 340
-            },
+            "shape": "edge",
             "attrs": {
-              "label": {
-                "text": "                                        TB4: External Cloud / User Zone"
+              "line": {
+                "targetMarker": {
+                  "name": "block",
+                  "width": 12,
+                  "height": 8
+                }
               }
             },
-            "visible": true,
-            "shape": "trust-boundary-box",
-            "zIndex": -1,
-            "id": "c1dc9087-b4d5-413d-b65b-9f54cd58cb93",
+            "id": "f9cb1ddc-c05e-41e1-b337-33b2aa80c7d4",
+            "zIndex": 0,
+            "source": {
+              "cell": "9537797c-75c0-4a56-900b-63792d419644",
+              "port": "8919812d-d81c-47fe-8f49-ead937db0e71"
+            },
+            "target": {
+              "x": -60,
+              "y": 370
+            },
             "data": {
-              "type": "tm.BoundaryBox",
-              "name": "                                        TB4: External Cloud / User Zone",
+              "type": "tm.Flow",
+              "name": "Data Flow",
               "description": "",
-              "isTrustBoundary": true,
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "crossingFlows": [
-                "f258ff21-9888-4d14-a47e-f1b91ce32983"
-              ],
-              "containedElements": [
-                "c8e87021-174b-4b57-b282-7a68febaec98"
-              ]
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
             }
           },
           {
@@ -746,8 +753,8 @@
           },
           {
             "position": {
-              "x": 130,
-              "y": -240
+              "x": 100,
+              "y": -280
             },
             "size": {
               "width": 200,
@@ -1518,9 +1525,57 @@
             "vertices": []
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Monitoring Data",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": [
+                "17395d35-4348-4392-beb8-216e6c6bae9a"
+              ]
+            },
+            "labels": [
+              "Monitoring Data"
+            ],
+            "id": "5c84e2f0-54c9-41e9-85f7-1c3533fc0a03",
+            "source": {
+              "x": -99,
+              "y": 32
+            },
+            "target": {
+              "cell": "3e266d6c-6c91-4258-ab82-3722a08dc9dd",
+              "port": "901a4f9f-5856-485b-999e-687bc7450f2a"
+            }
+          },
+          {
             "position": {
-              "x": 130,
-              "y": -150
+              "x": 100,
+              "y": -200
             },
             "size": {
               "width": 200,
@@ -1643,16 +1698,16 @@
           },
           {
             "position": {
-              "x": -310,
-              "y": 152
+              "x": -280,
+              "y": 320
             },
             "size": {
-              "width": 280,
+              "width": 220,
               "height": 150
             },
             "attrs": {
               "text": {
-                "text": "7.0 Telegram Bot"
+                "text": "8.0 Telegram Bot"
               },
               "body": {
                 "stroke": "#333333",
@@ -1748,7 +1803,7 @@
             "id": "9537797c-75c0-4a56-900b-63792d419644",
             "data": {
               "type": "tm.Process",
-              "name": "7.0 Telegram Bot",
+              "name": "8.0 Telegram Bot",
               "description": "Sends automatic alert notifications to the operator through Telegram when abnormal indoor air quality readings or predefined threshold conditions are detected by the monitoring system.",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1833,7 +1888,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Blynk HTTP API",
+              "name": "Node-RED Data Integration",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1847,7 +1902,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Blynk HTTP API"
+              "Node-RED Data Integration"
             ],
             "id": "7e01368d-1ae7-44fa-bb8f-deb01f8ed7fd",
             "source": {
@@ -1862,58 +1917,6 @@
               {
                 "x": -340,
                 "y": 10
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 17,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "HTTPS Alert \nNotification",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "HTTPS Alert \nNotification"
-            ],
-            "id": "20eb2f64-47c7-497e-ba81-fa0db940a45f",
-            "source": {
-              "x": -473,
-              "y": -90
-            },
-            "target": {
-              "x": -250,
-              "y": 210
-            },
-            "vertices": [
-              {
-                "x": -350,
-                "y": 100
               }
             ]
           },
@@ -2000,17 +2003,15 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": [
-                "c1dc9087-b4d5-413d-b65b-9f54cd58cb93"
-              ]
+              "trustBoundaryIds": []
             },
             "labels": [
               "Telegram Alert Message"
             ],
             "id": "f258ff21-9888-4d14-a47e-f1b91ce32983",
             "source": {
-              "x": -90,
-              "y": 230
+              "cell": "9537797c-75c0-4a56-900b-63792d419644",
+              "port": "8919812d-d81c-47fe-8f49-ead937db0e71"
             },
             "target": {
               "cell": "c8e87021-174b-4b57-b282-7a68febaec98",
@@ -2018,10 +2019,300 @@
             },
             "vertices": [
               {
+                "x": 20,
+                "y": 330
+              },
+              {
+                "x": 50,
+                "y": 290
+              },
+              {
                 "x": 30,
-                "y": 190
+                "y": 310
+              },
+              {
+                "x": 0,
+                "y": 330
+              },
+              {
+                "x": 60,
+                "y": 290
               }
-            ]
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
+          },
+          {
+            "position": {
+              "x": 100,
+              "y": -120
+            },
+            "size": {
+              "width": 200,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "D3 InfluxDB"
+              },
+              "topLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "a5220b31-5ec2-4013-8f47-d228d7f9269f"
+                },
+                {
+                  "group": "right",
+                  "id": "d339f333-203a-4e22-99b1-a580ba547881"
+                },
+                {
+                  "group": "bottom",
+                  "id": "a4b00115-4fd5-4466-b001-97c62842b042"
+                },
+                {
+                  "group": "left",
+                  "id": "901a4f9f-5856-485b-999e-687bc7450f2a"
+                }
+              ]
+            },
+            "id": "3e266d6c-6c91-4258-ab82-3722a08dc9dd",
+            "data": {
+              "type": "tm.Store",
+              "name": "D3 InfluxDB",
+              "description": "Stores time-series monitoring data, including environmental sensor readings such as temperature, humidity and MQ-135 raw values, for monitoring and visualisation through Grafana.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isALog": false,
+              "isEncrypted": false,
+              "isSigned": false,
+              "storesCredentials": false,
+              "storesInventory": false,
+              "threats": []
+            },
+            "zIndex": 20
+          },
+          {
+            "position": {
+              "x": -310,
+              "y": 159
+            },
+            "size": {
+              "width": 280,
+              "height": 150
+            },
+            "attrs": {
+              "text": {
+                "text": "7.0 Grafana Dashboard"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "d10f0354-f99a-4114-8c4f-118cdd2907ac"
+                },
+                {
+                  "group": "right",
+                  "id": "8919812d-d81c-47fe-8f49-ead937db0e71"
+                },
+                {
+                  "group": "bottom",
+                  "id": "8d350ede-7c62-4f6a-962d-de53b3dedd77"
+                },
+                {
+                  "group": "left",
+                  "id": "8043e9ee-0532-446c-8c97-fb1a2320ad15"
+                }
+              ]
+            },
+            "id": "2019c1cc-e533-4dfc-be8b-0b207089a90a",
+            "data": {
+              "type": "tm.Process",
+              "name": "7.0 Grafana Dashboard",
+              "description": "Provides a monitoring interface for authorised operators to view indoor air quality readings, including temperature, humidity and gas-related sensor data. It also supports security monitoring and manages Alert-01, Alert-02 and Alert-03 to notify authorised users of detected events.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            },
+            "zIndex": 21
           }
         ],
         "description": "Data flow diagram showing the ESP32 sensor nodes, Mosquitto MQTT broker, Python bridge, Mobius oneM2M platform, MySQL database and trust boundaries."
